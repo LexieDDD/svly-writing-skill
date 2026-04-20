@@ -1,0 +1,4 @@
+*.skill
+dist/
+__pycache__/
+.DS_Store
